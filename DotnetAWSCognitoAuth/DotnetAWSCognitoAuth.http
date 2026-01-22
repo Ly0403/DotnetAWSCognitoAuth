@@ -1,0 +1,6 @@
+@DotnetAWSCognitoAuth_HostAddress = http://localhost:5246
+
+GET {{DotnetAWSCognitoAuth_HostAddress}}/securre-data/
+Accept: application/json
+
+###
